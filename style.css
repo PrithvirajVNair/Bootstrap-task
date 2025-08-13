@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.navbar1{
+    z-index: 999;
+}
+.nav-logo{
+    padding-right: 80px;
+}
+.logo{
+    width: 50px;
+}
+.caption-c{
+    padding-bottom: 250px;;
+}
